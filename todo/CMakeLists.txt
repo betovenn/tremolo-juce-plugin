@@ -61,7 +61,7 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Windows")
 endif()
 
 # Adds a plugin target.
-set(TREMOLO_PLUGIN_NAME "Tremolo")
+set(TREMOLO_PLUGIN_NAME "Tremolo betovenn plugin")
 juce_add_plugin(
   TremoloCoursePlugin
   PRODUCT_NAME
@@ -69,11 +69,11 @@ juce_add_plugin(
   VERSION
     0.0.0
   COMPANY_NAME
-    # TODO: add company
+    Betovenn
   PLUGIN_MANUFACTURER_CODE
-    # TODO: add plugin manufacturer code
+    Btvn
   PLUGIN_CODE
-    # TODO: add plugin code
+    Trbv
   FORMATS
     Standalone
     AU
